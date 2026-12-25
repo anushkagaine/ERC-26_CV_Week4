@@ -1,3 +1,7 @@
+Tested with Python 3.12.5. I used mediapipe 0.10.21 because 0.10.14 could not be installed on my laptop.
+
+To run: pip install -r requirements.txt, then python main.py
+
 # Hand Gesture Swara Player: Student Guide
 
 **Computer Vision Club, BITS Goa | Week 4 Project**
